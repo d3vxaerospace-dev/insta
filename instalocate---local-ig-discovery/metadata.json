@@ -1,0 +1,7 @@
+{
+  "name": "InstaLocate - Local IG Discovery",
+  "description": "A sophisticated tool to discover local Instagram profiles and influencers in specific neighborhoods using AI-powered search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
